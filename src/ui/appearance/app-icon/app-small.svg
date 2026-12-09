@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bgGrad" x1="16%" y1="0%" x2="84%" y2="100%" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#3696FF"/>
+      <stop offset="44%" stop-color="#126BE8"/>
+      <stop offset="100%" stop-color="#063799"/>
+    </linearGradient>
+    <radialGradient id="topBloom" cx="32" cy="5" r="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9FDFFF" stop-opacity="0.38"/>
+      <stop offset="52%" stop-color="#3B9EFF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0A58D0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topRim" x1="0%" y1="0%" x2="0%" y2="100%" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.40"/>
+      <stop offset="22%" stop-color="#CBE7FF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#90CCFF" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="bracketGrad" x1="0%" y1="0%" x2="100%" y2="100%" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#F2F9FF"/>
+      <stop offset="100%" stop-color="#A8DCFF"/>
+    </linearGradient>
+    <clipPath id="tileClip">
+      <rect x="0" y="0" width="64" height="64" rx="14"/>
+    </clipPath>
+    <filter id="emblemShadow">
+      <feDropShadow dx="0" dy="1.2" stdDeviation="0.95" flood-color="#03184A" flood-opacity="0.38"/>
+    </filter>
+  </defs>
+
+  <!-- Edge-to-edge pixel-aligned full-bleed tile for 16px / 24px / 32px -->
+  <rect x="0" y="0" width="64" height="64" rx="14" fill="url(#bgGrad)"/>
+  <rect x="0" y="0" width="64" height="64" rx="14" fill="url(#topBloom)" clip-path="url(#tileClip)"/>
+  <rect x="1" y="1" width="62" height="62" rx="13" fill="none" stroke="url(#topRim)" stroke-width="1.2"/>
+
+  <!-- Pixel-grid-aligned dual viewfinder brackets (sharp at 16px / 24px / 32px) -->
+  <path d="M 27 12 L 18 12 C 14.69 12 12 14.69 12 18 L 12 27" fill="none" stroke="url(#bracketGrad)" stroke-width="7.6" stroke-linecap="round" stroke-linejoin="round" filter="url(#emblemShadow)"/>
+  <path d="M 37 52 L 46 52 C 49.31 52 52 49.31 52 46 L 52 37" fill="none" stroke="url(#bracketGrad)" stroke-width="7.6" stroke-linecap="round" stroke-linejoin="round" filter="url(#emblemShadow)"/>
+
+  <!-- Crisp grid-aligned rounded Play Triangle (x=24 snaps to integer pixel at 16/24/32px) -->
+  <path d="M 24 22.0 Q 24 19.0 26.6 20.5 L 43.4 30.4 Q 46.0 32.0 43.4 33.6 L 26.6 43.5 Q 24 45.0 24 42.0 Z" fill="#FFFFFF" filter="url(#emblemShadow)"/>
+</svg>

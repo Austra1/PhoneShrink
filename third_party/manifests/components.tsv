@@ -1,0 +1,46 @@
+Id	Packages	Version	License	Source	Origin
+project		0.17.0	GPL-3.0-or-later	PhoneShrink-0.17.0/	PhoneShrink-0.17.0-corresponding-source.zip (project repository)
+qt6-base	qt6-base	6.12.0-2	LGPL-3.0-only	mingw-w64-qt6-base-6.12.0-2.src.tar.zst	https://repo.msys2.org/mingw/sources/mingw-w64-qt6-base-6.12.0-2.src.tar.zst
+sqlite	sqlite	3.54.1-2	SQLite Public Domain	mingw-w64-sqlite-3.54.1-2.src.tar.zst	https://repo.msys2.org/mingw/sources/mingw-w64-sqlite-3.54.1-2.src.tar.zst
+gcc-runtime	gcc;libgcc;libstdc++;libgomp	16.2.0-7	GPL-3.0-or-later WITH GCC-exception-3.1	mingw-w64-gcc-16.2.0-7.src.tar.zst	https://repo.msys2.org/mingw/sources/mingw-w64-gcc-16.2.0-7.src.tar.zst
+winpthreads	libwinpthread	14.0.0.r598.ge3d18511f-1	MIT AND BSD-3-Clause	mingw-w64-winpthreads-14.0.0.r598.ge3d18511f-1.src.tar.zst	https://repo.msys2.org/mingw/sources/mingw-w64-winpthreads-14.0.0.r598.ge3d18511f-1.src.tar.zst
+brotli	brotli	1.2.1-1	MIT	mingw-w64-brotli-1.2.1-1.src.tar.zst	https://repo.msys2.org/mingw/sources/mingw-w64-brotli-1.2.1-1.src.tar.zst
+bzip2	bzip2	1.0.8-4	bzip2-1.0.6	mingw-w64-bzip2-1.0.8-4.src.tar.zst	https://repo.msys2.org/mingw/sources/mingw-w64-bzip2-1.0.8-4.src.tar.zst
+dav1d	dav1d	1.5.5-1	BSD-2-Clause	mingw-w64-dav1d-1.5.5-1.src.tar.zst	https://repo.msys2.org/mingw/sources/mingw-w64-dav1d-1.5.5-1.src.tar.zst
+double-conversion	double-conversion	3.4.0-1	BSD-3-Clause	mingw-w64-double-conversion-3.4.0-1.src.tar.zst	https://repo.msys2.org/mingw/sources/mingw-w64-double-conversion-3.4.0-1.src.tar.zst
+freetype	freetype	2.15.0-1	FTL	mingw-w64-freetype-2.15.0-1.src.tar.zst	https://repo.msys2.org/mingw/sources/mingw-w64-freetype-2.15.0-1.src.tar.zst
+gettext-runtime	gettext-runtime	1.0-1	LGPL-2.1-or-later	mingw-w64-gettext-1.0-1.src.tar.zst	https://repo.msys2.org/mingw/sources/mingw-w64-gettext-1.0-1.src.tar.zst
+glib2	glib2	2.90.1-1	LGPL-2.1-or-later	mingw-w64-glib2-2.90.1-1.src.tar.zst	https://repo.msys2.org/mingw/sources/mingw-w64-glib2-2.90.1-1.src.tar.zst
+graphite2	graphite2	1.3.15-1	LGPL-2.1-or-later	mingw-w64-graphite2-1.3.15-1.src.tar.zst	https://repo.msys2.org/mingw/sources/mingw-w64-graphite2-1.3.15-1.src.tar.zst
+harfbuzz	harfbuzz	15.2.0-1	MIT	mingw-w64-harfbuzz-15.2.0-1.src.tar.zst	https://repo.msys2.org/mingw/sources/mingw-w64-harfbuzz-15.2.0-1.src.tar.zst
+icu	icu	78.3-4	Unicode-3.0 / ICU	mingw-w64-icu-78.3-4.src.tar.zst	https://repo.msys2.org/mingw/sources/mingw-w64-icu-78.3-4.src.tar.zst
+libb2	libb2	0.98.1-3	CC0-1.0	mingw-w64-libb2-0.98.1-3.src.tar.zst	https://repo.msys2.org/mingw/sources/mingw-w64-libb2-0.98.1-3.src.tar.zst
+libiconv	libiconv	1.19.1-1	LGPL-2.1-or-later	mingw-w64-libiconv-1.19.1-1.src.tar.zst	https://repo.msys2.org/mingw/sources/mingw-w64-libiconv-1.19.1-1.src.tar.zst
+libpng	libpng	1.6.59-2	libpng-2.0	mingw-w64-libpng-1.6.59-2.src.tar.zst	https://repo.msys2.org/mingw/sources/mingw-w64-libpng-1.6.59-2.src.tar.zst
+x264	libx264	0.165.r3222.b35605a-3	GPL-2.0-or-later	mingw-w64-x264-0.165.r3222.b35605a-3.src.tar.zst	https://repo.msys2.org/mingw/sources/mingw-w64-x264-0.165.r3222.b35605a-3.src.tar.zst
+md4c	md4c	0.6.0-1	MIT	mingw-w64-md4c-0.6.0-1.src.tar.zst	https://repo.msys2.org/mingw/sources/mingw-w64-md4c-0.6.0-1.src.tar.zst
+pcre2	pcre2	10.49-2	BSD-3-Clause WITH PCRE2-exception	mingw-w64-pcre2-10.49-2.src.tar.zst	https://repo.msys2.org/mingw/sources/mingw-w64-pcre2-10.49-2.src.tar.zst
+zlib	zlib	1.4-2	Zlib	mingw-w64-zlib-1.4-2.src.tar.zst	https://repo.msys2.org/mingw/sources/mingw-w64-zlib-1.4-2.src.tar.zst
+zstd	zstd	1.5.7-2	BSD-3-Clause	mingw-w64-zstd-1.5.7-2.src.tar.zst	https://repo.msys2.org/mingw/sources/mingw-w64-zstd-1.5.7-2.src.tar.zst
+libjpeg-turbo	libjpeg-turbo	3.2.1-1	IJG AND BSD-3-Clause	mingw-w64-libjpeg-turbo-3.2.1-1.src.tar.zst	https://repo.msys2.org/mingw/sources/mingw-w64-libjpeg-turbo-3.2.1-1.src.tar.zst
+libheif		1.23.7-2	LGPL-3.0-or-later AND MIT	mingw-w64-libheif-1.23.7-2.src.tar.zst	https://repo.msys2.org/mingw/sources/mingw-w64-libheif-1.23.7-2.src.tar.zst
+libde265	libde265	1.1.3-1	LGPL-3.0-or-later AND MIT	mingw-w64-libde265-1.1.3-1.src.tar.zst	https://repo.msys2.org/mingw/sources/mingw-w64-libde265-1.1.3-1.src.tar.zst
+libraw	libraw	0.22.3-1	LGPL-2.1-or-later OR CDDL-1.0	mingw-w64-libraw-0.22.3-1.src.tar.zst	https://repo.msys2.org/mingw/sources/mingw-w64-libraw-0.22.3-1.src.tar.zst
+libtiff	libtiff	4.7.2-2	libtiff	mingw-w64-libtiff-4.7.2-2.src.tar.zst	https://repo.msys2.org/mingw/sources/mingw-w64-libtiff-4.7.2-2.src.tar.zst
+libwebp	libwebp	1.6.0-1	BSD-3-Clause	mingw-w64-libwebp-1.6.0-1.src.tar.zst	https://repo.msys2.org/mingw/sources/mingw-w64-libwebp-1.6.0-1.src.tar.zst
+jbigkit	jbigkit	2.1-6	GPL-2.0-or-later	mingw-w64-jbigkit-2.1-6.src.tar.zst	https://repo.msys2.org/mingw/sources/mingw-w64-jbigkit-2.1-6.src.tar.zst
+lerc	lerc	4.1.1-1	Apache-2.0	mingw-w64-lerc-4.1.1-1.src.tar.zst	https://repo.msys2.org/mingw/sources/mingw-w64-lerc-4.1.1-1.src.tar.zst
+libdeflate	libdeflate	1.26-1	MIT	mingw-w64-libdeflate-1.26-1.src.tar.zst	https://repo.msys2.org/mingw/sources/mingw-w64-libdeflate-1.26-1.src.tar.zst
+lcms2	lcms2	2.20-1	MIT	mingw-w64-lcms2-2.20-1.src.tar.zst	https://repo.msys2.org/mingw/sources/mingw-w64-lcms2-2.20-1.src.tar.zst
+xz	xz	5.8.4-1	0BSD	mingw-w64-xz-5.8.4-1.src.tar.zst	https://repo.msys2.org/mingw/sources/mingw-w64-xz-5.8.4-1.src.tar.zst
+ffmpeg		9.1	GPL-2.0-or-later	ffmpeg-9.1.tar.xz	https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz
+nv-codec-headers		n12.2.72.0	MIT	nv-codec-headers-n12.2.72.0.tar.gz	https://github.com/FFmpeg/nv-codec-headers/archive/refs/tags/n12.2.72.0.tar.gz
+amf		1.5.3	MIT	AMF-1.5.3-headers.tar.gz	https://github.com/GPUOpen-LibrariesAndSDKs/AMF/releases/tag/v1.5.3
+libvpl		2.17.0	MIT	libvpl-2.17.0.tar.gz	https://github.com/intel/libvpl/releases/tag/v2.17.0
+SDL2		2.32.10-1	Zlib	mingw-w64-SDL2-2.32.10-1.src.tar.zst	https://repo.msys2.org/mingw/sources/mingw-w64-SDL2-2.32.10-1.src.tar.zst
+oxipng		10.2.1-2	MIT	mingw-w64-oxipng-10.2.1-2.src.tar.zst	https://repo.msys2.org/mingw/sources/mingw-w64-oxipng-10.2.1-2.src.tar.zst
+rust-runtime		1.99.0-1	MIT OR Apache-2.0	mingw-w64-rust-1.99.0-1.src.tar.zst	https://repo.msys2.org/mingw/sources/mingw-w64-rust-1.99.0-1.src.tar.zst
+android-platform-tools		37.0.3-16887417	Apache-2.0 AND LGPL-2.1-or-later (statically linked libusb; see licenses/android-platform-tools/NOTICE.txt)	platform-tools-r37.0.3-windows.zip (SHA256: 89d108360a3bf2924d3bea837239edaccc22fd6ff5befd3787c4348a9fe4f09d; adb.exe SHA256: bae5ce98846b19caa74a34900850caa8b21d01976932b2ad83baeb5de5651aee)	https://dl.google.com/android/repository/platform-tools-latest-windows.zip ; https://android.googlesource.com/platform/packages/modules/adb ; https://github.com/libusb/libusb
+musl		bundled-in-zig-0.15.2	MIT (statically linked into tools/phoneshrink-replace-{aarch64,armv7a,x86_64}; see licenses/android-helper/musl-COPYRIGHT.txt)	zig-x86_64-windows-0.15.2/lib/libc/musl (built with Zig 0.15.2; see licenses/android-helper/zig-LICENSE.txt)	https://musl.libc.org/ ; https://ziglang.org/download/
+lucide-icons		1.89.0	ISC AND MIT (compiled into C++ QPainterPath table src/ui/appearance/glyph_data.inl; see licenses/lucide-icons/LICENSE)	third_party/lucide-icons/	https://lucide.dev/ ; https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/
+fonts-inter		4.1	OFL-1.1 (embedded via src/ui/appearance/fonts/fonts.qrc; see licenses/fonts-inter/OFL.txt)	third_party/fonts-inter/	https://rsms.me/inter/ ; https://cdn.jsdelivr.net/npm/inter-ui@4.1.1/LICENSE.txt

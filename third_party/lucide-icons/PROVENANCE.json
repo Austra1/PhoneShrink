@@ -1,0 +1,232 @@
+{
+  "name": "Lucide Icons",
+  "package": "lucide-static@1.89.0",
+  "version": "1.89.0",
+  "license": "ISC",
+  "homepage": "https://lucide.dev/",
+  "source_url": "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/",
+  "license_sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+  "icon_count": 55,
+  "icons": {
+    "chevron-left": {
+      "bytes": 321,
+      "sha256": "ffb678a9a03df6ac58b75c44707c861ee9308cf577103871cc4767f37f2346a6"
+    },
+    "search": {
+      "bytes": 352,
+      "sha256": "288ca0408c791f94aa6a5607161982d35f0172f9641056fc3762129bed2444ab"
+    },
+    "layers": {
+      "bytes": 587,
+      "sha256": "393e6547d7ff03111bb94c2a7625ae3fbd231b58fc7a98df583fa7e114ae8bf0"
+    },
+    "ellipsis": {
+      "bytes": 391,
+      "sha256": "b13036b5328a9b05375a605e42b0a664f1a8e8d6b6f62c3de4d7db710446554c"
+    },
+    "smartphone": {
+      "bytes": 375,
+      "sha256": "f5d02e1e8231dcf31996909363787dacd5bcc8540465e4b5aabfbc16d6d92a03"
+    },
+    "folder": {
+      "bytes": 419,
+      "sha256": "6f438f174773e49a98f0168c830d1ce34c64409240e225873989db2e9778afd3"
+    },
+    "play": {
+      "bytes": 381,
+      "sha256": "af17e7cc9024d396bf8561a3a964723c09862c3d30d3cfde4525981169c9a688"
+    },
+    "image": {
+      "bytes": 434,
+      "sha256": "284d8f8134219174be8adc5b556bc90e0b951f1942c7e5eab9989430c8321a7b"
+    },
+    "check": {
+      "bytes": 315,
+      "sha256": "027d4fa3cf9054584977e4e5bf2765dbf3eaa95b70badb35e41a87e0d678fdb9"
+    },
+    "triangle-alert": {
+      "bytes": 430,
+      "sha256": "648806a420c6dff9bb648b48a0643b17624d7f1c34c4f446dcd771b60f320c60"
+    },
+    "copy": {
+      "bytes": 414,
+      "sha256": "a0d43351f88944f9dd05e20174608f51cd9d417b19752a2473e6c5df5b3b4005"
+    },
+    "refresh-cw": {
+      "bytes": 473,
+      "sha256": "4ec2aa97a75897802ff2d4d3d801fe8f24d0fd448bd25194b0fba3dc02142de2"
+    },
+    "chevron-right": {
+      "bytes": 321,
+      "sha256": "6647647fdef9bba3a0c0a60159b1b458fb04cb89c4a09fc7b6cc4c940ec27033"
+    },
+    "chevron-down": {
+      "bytes": 319,
+      "sha256": "c9dfcc557dc1e5c71055e68f94b661c1f703788ffcd3c2cbd5cf54a75333a576"
+    },
+    "chevron-up": {
+      "bytes": 319,
+      "sha256": "da4703a98604858e83122c2a06e5efa78ffcf13081ee5ae761f0c260e3ca5b51"
+    },
+    "external-link": {
+      "bytes": 416,
+      "sha256": "50c7e5ab08812981b8482449e65559f0c5bccf5f0b76054fd7ce62a500c77010"
+    },
+    "minus": {
+      "bytes": 308,
+      "sha256": "768345f58c8ac543d84d0c28421311a42e1e19ed111e5398c487ea71621195be"
+    },
+    "square": {
+      "bytes": 338,
+      "sha256": "4ee5069764cd7557b63fae82af28c0d4433e0599dc3714891da4eeb606b55bde"
+    },
+    "x": {
+      "bytes": 332,
+      "sha256": "89bdd38b28b5d3f19ddc4e1ba1be40e183840ec0c8754a1a3541c078bd4419fa"
+    },
+    "film": {
+      "bytes": 507,
+      "sha256": "5ce77dd8e1f9332d66fe9f565705352c64fcf1b9ac9267d6cf9223dd21106587"
+    },
+    "folder-open": {
+      "bytes": 483,
+      "sha256": "152619462ef50cedd434b1a1080bbbd55983f5974f4a00b06dc377565875a038"
+    },
+    "file-video": {
+      "bytes": 574,
+      "sha256": "e2b04c8de339e6d3628346957dcafaf17399b1db5fe9f89fc337cc3e1981a669"
+    },
+    "file-image": {
+      "bytes": 552,
+      "sha256": "4a8379a862646f5d992f95ecc813270dbe2494a502f5deb6cf9b2fce0a56704c"
+    },
+    "clapperboard": {
+      "bytes": 512,
+      "sha256": "c23b22398061c1a569c2f170d9b78da7e2852877b37209ae9cafce892d05896f"
+    },
+    "sparkles": {
+      "bytes": 646,
+      "sha256": "a1746de412b8c65bbaf4cef24e0c75070872560d91ef5288ba916c14378efd77"
+    },
+    "usb": {
+      "bytes": 514,
+      "sha256": "97f3b0f0fa0c1c61e5b3132b581443e6808e01f3990fc92d09a098ee08faa4a6"
+    },
+    "cable": {
+      "bytes": 608,
+      "sha256": "5155c64cda0a1c8c42cc7066f33b34cf2b58ea852fca1d17c59eeca32d3c119b"
+    },
+    "unplug": {
+      "bytes": 566,
+      "sha256": "4e0669aeb7ec8a425b65d16eb4e58b2411b2ea1fc5880a336b1aab3ebaf63460"
+    },
+    "plug-zap": {
+      "bytes": 492,
+      "sha256": "07fcb3b6ce2c83812ed2c55040df87400e924b1843fe62a28494ed02a9c24b10"
+    },
+    "pause": {
+      "bytes": 389,
+      "sha256": "d1647846b0edbd04fe0f3deaee64ab6dff7a630e12e8469bc33e8f85c09ee813"
+    },
+    "zoom-in": {
+      "bytes": 454,
+      "sha256": "cde979b50629bff04fa7535fdbf66aaa3265f55380f898be5e335f98bf388022"
+    },
+    "columns-2": {
+      "bytes": 365,
+      "sha256": "93d40330abb04f61482611a01262dc796d1623de2630c47dafd39d07e3dc6258"
+    },
+    "eye": {
+      "bytes": 434,
+      "sha256": "79087f0039b22fe368f2fa54a1dde4fc07461e6bbc2f7e0cee7846a945bec908"
+    },
+    "sliders-horizontal": {
+      "bytes": 511,
+      "sha256": "d40fe887896f89bb52c037668a304408e3b37c3e22e33be921456eeb4e4e6919"
+    },
+    "list-checks": {
+      "bytes": 418,
+      "sha256": "8c56bbbfa7a925ca8e69c79e5aa943bc0a8c8e628b7db6ba9cdca4f1fcbb8e46"
+    },
+    "history": {
+      "bytes": 402,
+      "sha256": "7833eae8e16ee2ccb96f9690ed34f996e28d3ea470f1eac9045c9d719ccb78a8"
+    },
+    "hard-drive": {
+      "bytes": 540,
+      "sha256": "ff2d1ad3bd51b6d8f9aa4878f58afcba2f667c788b2ef02c38378528f25b3df1"
+    },
+    "trash-2": {
+      "bytes": 467,
+      "sha256": "ba4185af0c15db768e7bcedc5b5961280ff8a5f7707c872a1618b43ac6aed41c"
+    },
+    "rotate-ccw": {
+      "bytes": 378,
+      "sha256": "0ae6f25b1f3b9299a5a516407535eca1b521ecfdf6a9597443bf3ee6be438733"
+    },
+    "download": {
+      "bytes": 397,
+      "sha256": "414bbc013600711435fc1e92ceaa807a280e9c368fac0464e82a7d58c99a0e81"
+    },
+    "arrow-left-right": {
+      "bytes": 400,
+      "sha256": "6bcd78d5f1b47dffb5224ad88de098064fd57834e19c41623c76374f7798414d"
+    },
+    "plus": {
+      "bytes": 331,
+      "sha256": "5dd4c4355396953d696641a33f63f392b8da6ded0a198a70a74169cee0e1e1e5"
+    },
+    "list-filter": {
+      "bytes": 360,
+      "sha256": "c738f5d5db8a100d64cc29a1ea0c25f498f2534894ef355a8ea15cdef0a8469a"
+    },
+    "circle-check": {
+      "bytes": 361,
+      "sha256": "6c1caede317e9b11ab830b7d2329deeb5a550af19057aca6fa9d64906cd77325"
+    },
+    "circle-alert": {
+      "bytes": 415,
+      "sha256": "9e85c8ac68f9d1e876f37b0d1e19d09502b92c6152ebd0c87a853cca733c8203"
+    },
+    "info": {
+      "bytes": 369,
+      "sha256": "a900cd9dec47d0a29461f6b1a121a267c80fe288c3b18ae0ff3a2807530ef6b1"
+    },
+    "shield-check": {
+      "bytes": 498,
+      "sha256": "046939f5eed4aea8b0ef21ec0e884ae8304257d6ada32193fb98f10f31c75cc6"
+    },
+    "cpu": {
+      "bytes": 664,
+      "sha256": "79902212c7f1204f661b39ac02ae0e5bd525457572e520c274511de3e56f6e4e"
+    },
+    "settings": {
+      "bytes": 665,
+      "sha256": "ee8bca3c67b825299f106e5b6fd0d2d85cc62e27f18c26b6baf54934e60e9916"
+    },
+    "sun": {
+      "bytes": 559,
+      "sha256": "c12fe016811cf701766ab8c6d180487fd442df16ee9a1ebe6acec3bab0cc8bcf"
+    },
+    "moon": {
+      "bytes": 409,
+      "sha256": "5dcb8936cb5af818e1c57e8388156c20706e696b12e751deb89ef8795f3fb3f3"
+    },
+    "monitor": {
+      "bytes": 424,
+      "sha256": "b51a5b3f2aa5273bd13fd5cfa1efd6bcda33f9a6adaecf5380e22d32f72df40f"
+    },
+    "file-text": {
+      "bytes": 524,
+      "sha256": "a14aa883282544ab0ce0909cda49920cecf9c27ad5314fb71e7a90e1b3159d69"
+    },
+    "palette": {
+      "bytes": 649,
+      "sha256": "12928a5c045d941df79f2fbb6f201d4afb9987085b7cec278ad80015fac83f7d"
+    },
+    "clock": {
+      "bytes": 347,
+      "sha256": "38e36c0c07d08bcfa2da23138079ed497a87f706ddbcfc0a540a9b9eeb59aa07"
+    }
+  }
+}

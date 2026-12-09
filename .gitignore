@@ -1,0 +1,39 @@
+# Local toolchains, build outputs and user state
+/.tools/
+/.work*/
+/build/
+/data/
+/dist/
+/GitHub/
+/hotfix-0.17.0/
+/final-fix-0.17.0/
+/refactor-B/
+/成品/
+/review-*/
+
+# Legacy local development archives (excluded from public repository)
+/docs/*
+!/docs/USER_GUIDE.md
+!/docs/BUILDING.md
+/experiments/
+/first-stage/
+/stage2-appearance/
+/stage-3/
+/stage-4-images/
+/stage-5-mtp/
+/stage-6-experience/
+/清理可重建产物.ps1
+/项目总控.md
+
+# IDE / CMake / runtime artifacts
+/.vs/
+/.idea/
+CMakeUserPresets.json
+CMakeCache.txt
+*.zip
+*.log
+adbkey*
+queue.sqlite*
+connection.ini
+private-*
+write-pairing.json

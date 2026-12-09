@@ -1,0 +1,53 @@
+{
+  "name": "Inter",
+  "version": "4.1 (Google Fonts v21 static TTF)",
+  "license": "SIL Open Font License 1.1 (OFL-1.1)",
+  "homepage": "https://rsms.me/inter/",
+  "license_source": "https://cdn.jsdelivr.net/npm/inter-ui@4.1.1/LICENSE.txt",
+  "license_sha256": "cc36dd53b88f8c7f138b9708e0c4b598816e4e52c7e252859e67e1e7edbcf117",
+  "fonts": {
+    "Inter-Regular.ttf": {
+      "weight": 400,
+      "bytes": 324820,
+      "sha256": "1b08e7fc267a5c7e1d614100f604b83e7e8a0be241f0f288faa2b3ac93a683ba",
+      "url": "https://fonts.gstatic.com/s/inter/v21/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf",
+      "ttf_meta": {
+        "weightClass": 400,
+        "name_1": "Inter",
+        "name_2": "Regular",
+        "name_4": "Inter Regular",
+        "name_5": "Version 4.001;git-66647c0bb"
+      }
+    },
+    "Inter-Medium.ttf": {
+      "weight": 500,
+      "bytes": 325304,
+      "sha256": "8c883f63b2c4157d997319f2c8bc6995ed4357ef371940d31ca159004a4aae63",
+      "url": "https://fonts.gstatic.com/s/inter/v21/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf",
+      "ttf_meta": {
+        "weightClass": 500,
+        "name_1": "Inter Medium",
+        "name_2": "Regular",
+        "name_4": "Inter Medium",
+        "name_5": "Version 4.001;git-66647c0bb",
+        "name_16": "Inter",
+        "name_17": "Medium"
+      }
+    },
+    "Inter-SemiBold.ttf": {
+      "weight": 600,
+      "bytes": 326048,
+      "sha256": "e7a1aaf7eda9f2fad4131725fa556265ec75ca7b2d756260173a040363e8d4f7",
+      "url": "https://fonts.gstatic.com/s/inter/v21/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf",
+      "ttf_meta": {
+        "weightClass": 600,
+        "name_1": "Inter SemiBold",
+        "name_2": "Regular",
+        "name_4": "Inter SemiBold",
+        "name_5": "Version 4.001;git-66647c0bb",
+        "name_16": "Inter",
+        "name_17": "SemiBold"
+      }
+    }
+  }
+}

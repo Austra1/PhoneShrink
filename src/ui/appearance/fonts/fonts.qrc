@@ -1,0 +1,7 @@
+<!DOCTYPE RCC><RCC version="1.0">
+<qresource prefix="/phoneshrink/fonts">
+    <file>Inter-Regular.ttf</file>
+    <file>Inter-Medium.ttf</file>
+    <file>Inter-SemiBold.ttf</file>
+</qresource>
+</RCC>

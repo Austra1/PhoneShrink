@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bgGrad" x1="18%" y1="0%" x2="82%" y2="100%" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#3494FF"/>
+      <stop offset="36%" stop-color="#136CE7"/>
+      <stop offset="74%" stop-color="#0A4DC0"/>
+      <stop offset="100%" stop-color="#063492"/>
+    </linearGradient>
+    <radialGradient id="topBloom" cx="32" cy="6" r="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9EDBFF" stop-opacity="0.44"/>
+      <stop offset="46%" stop-color="#3C9EFF" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0A58D0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bottomBounce" cx="50" cy="59" r="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60BDFF" stop-opacity="0.18"/>
+      <stop offset="60%" stop-color="#1A74EE" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#063492" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="innerBevel" x1="0%" y1="0%" x2="0%" y2="100%" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.50"/>
+      <stop offset="18%" stop-color="#D8EEFF" stop-opacity="0.18"/>
+      <stop offset="65%" stop-color="#8BC6FF" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#A6D8FF" stop-opacity="0.20"/>
+    </linearGradient>
+    <linearGradient id="phoneGlass" x1="15%" y1="0%" x2="85%" y2="100%" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.17"/>
+      <stop offset="50%" stop-color="#CBE8FF" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#76BEFF" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="phoneRim" x1="0%" y1="0%" x2="0%" y2="100%" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#B8DEFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#96CEFF" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="bracketGrad" x1="0%" y1="0%" x2="100%" y2="100%" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#F2F9FF"/>
+      <stop offset="55%" stop-color="#B2DEFF"/>
+      <stop offset="100%" stop-color="#80C6FF"/>
+    </linearGradient>
+    <linearGradient id="playGrad" x1="0%" y1="0%" x2="0%" y2="100%" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="72%" stop-color="#F3F8FF"/>
+      <stop offset="100%" stop-color="#DDECFD"/>
+    </linearGradient>
+    <clipPath id="tileClip">
+      <rect x="2" y="2" width="60" height="60" rx="13"/>
+    </clipPath>
+    <filter id="bracketShadow">
+      <feDropShadow dx="0" dy="1.2" stdDeviation="1.3" flood-color="#03194D" flood-opacity="0.40"/>
+    </filter>
+    <filter id="playShadow">
+      <feDropShadow dx="0" dy="1.7" stdDeviation="1.8" flood-color="#03174A" flood-opacity="0.46"/>
+    </filter>
+  </defs>
+
+  <!-- Full-bleed Windows rounded cobalt tile -->
+  <rect x="2" y="2" width="60" height="60" rx="13" fill="url(#bgGrad)"/>
+  <rect x="2" y="2" width="60" height="60" rx="13" fill="url(#topBloom)" clip-path="url(#tileClip)"/>
+  <rect x="2" y="2" width="60" height="60" rx="13" fill="url(#bottomBounce)" clip-path="url(#tileClip)"/>
+
+  <!-- Sleek frosted-glass portrait smartphone frame (concentric with corner brackets) -->
+  <rect x="16" y="11.5" width="32" height="41" rx="7.5" fill="url(#phoneGlass)" stroke="url(#phoneRim)" stroke-width="0.85"/>
+  <rect x="27.5" y="47.2" width="9" height="1.5" rx="0.75" fill="#FFFFFF" fill-opacity="0.34"/>
+
+  <!-- Ultra-clean Apple-grade top glass inner bevel rim -->
+  <rect x="2.4" y="2.4" width="59.2" height="59.2" rx="12.6" fill="none" stroke="url(#innerBevel)" stroke-width="0.8"/>
+
+  <!-- Dual symmetrical inward-gathering viewfinder brackets (exact cubic circular arcs concentric with phone frame) -->
+  <path d="M 29.5 11.5 L 23.5 11.5 C 19.36 11.5 16 14.86 16 19 L 16 25" fill="none" stroke="url(#bracketGrad)" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" filter="url(#bracketShadow)"/>
+  <path d="M 34.5 52.5 L 40.5 52.5 C 44.64 52.5 48 49.14 48 45 L 48 39" fill="none" stroke="url(#bracketGrad)" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" filter="url(#bracketShadow)"/>
+
+  <!-- Sculpted pearl-white rounded Play Triangle (optically centered inside display) -->
+  <path d="M 26.4 22.8 Q 26.4 19.9 28.9 21.4 L 41.6 28.9 Q 44.1 30.4 41.6 31.9 L 28.9 39.4 Q 26.4 40.9 26.4 38.0 Z" fill="url(#playGrad)" filter="url(#playShadow)"/>
+</svg>
